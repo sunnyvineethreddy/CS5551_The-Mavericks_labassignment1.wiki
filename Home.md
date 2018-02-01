@@ -52,7 +52,7 @@
 
 > Issues on Boards
 
-![issues] (https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/No%20of%20issues.png)
+![issues](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/No%20of%20issues.png)
 
 > BurnDown Graph of Milestones
 
@@ -66,3 +66,10 @@
 ## Task-4 :- UML Class Diagram for Bank ATM system
 
 ![classdigram](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/atm.PNG)
+
+
+## References : -
+
+[1]. https://google-developer-training.gitbooks.io/android-developer-fundamentals-course-practicals/content/en/Unit%201/11_p_hello_world.html
+
+[2]. https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/class-diagram-for-ATM-system-UML/Class-Diagram-ATM-system-750x660.png
