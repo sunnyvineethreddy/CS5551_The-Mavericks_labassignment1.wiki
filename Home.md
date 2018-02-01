@@ -65,4 +65,4 @@
 
 ## Task-4 :- UML Class Diagram for Bank ATM system
 
-![classdiagram] (https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/classdiagram.PNG)
+![classdigram](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/classdiagram.PNG)
